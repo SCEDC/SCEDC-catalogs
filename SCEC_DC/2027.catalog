@@ -1,0 +1,22 @@
+###############################################################################
+# The following is an SCEDC-format listing of catalog data from the Southern  #
+# California Earthquake Data Center (SCEDC) holdings for 2027. For a format   #
+# description, see http://www.data.scec.org/ftp/catalogs/SCEC_DC. The data  # 
+# below include local, regional, and quarry-blast events with epicenters be-  #
+# tween latitudes 32.0S and 37.0N and longitudes between -122.0W and -114.0E. # 
+# For other event types or locations, see the SCEDC catalog-search page at    #
+# http://www.data.scec.org/catalog_search.            		      #
+############################################################################### 
+#YYY/MM/DD HH:mm:SS.ss ET GT MAG  M    LAT     LON     DEPTH Q  EVID     NPH NGRM
+2027/01/01 01:18:16.22 eq  l 0.71 l    33.539 -116.702   5.6 A 41382639   56 1371
+2027/01/01 02:15:48.52 eq  l 0.77 l    33.486 -116.559   6.8 A 41382647   51 1725
+2027/01/01 02:21:01.07 eq  l 0.92 l    33.298 -116.764  11.3 A 41382655   61 1292
+2027/01/01 02:27:11.30 eq  l 1.27 l    33.926 -116.722  16.0 A 41382663   84 2407
+2027/01/01 04:27:37.88 eq  l 1.20 l    33.179 -116.049   6.5 A 41382671   62 1540
+2027/01/01 04:41:27.30 eq  l 1.47 l    34.266 -118.490  12.2 A 41382679   75 2375
+2027/01/01 05:07:27.85 eq  l 0.64 l    33.532 -116.719   5.8 A 41382687   36 1126
+2027/01/01 07:29:48.00 eq  l 1.02 l    33.535 -116.707   6.1 A 41382695   67 1857
+2027/01/01 07:46:26.38 eq  l 0.98 l    33.300 -116.765   9.8 A 41382703   76 1383
+2027/01/01 08:03:09.09 eq  l 1.79 l    33.696 -117.552  11.3 0.75 41382711   11 1988
+
+### Number of rows returned:10 
